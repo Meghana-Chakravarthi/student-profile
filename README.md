@@ -1,23 +1,39 @@
-# Getting Started with Create React App
+# Smart Student Profile
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple React app to manage student profiles.
 
-## Available Scripts
+## Features
+- Register student details
+- View profile
+- Edit profile
+- Data persists with localStorage
 
-In the project directory, you can run:
+## Setup
+```bash
+npm install
+npm start
+```
 
-### `npm start`
+Open [http://localhost:3000](http://localhost:3000) to view it.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Project Structure
+```
+src/
+├── App.js
+├── components/
+│   ├── Registration.js
+│   ├── Profile.js
+│   └── EditProfile.js
+├── styles.css
+└── index.js
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## How to Use
+1. Fill in registration form (name, roll, branch, email)
+2. View your profile
+3. Click "Edit Profile" to make changes
+4. Click "Reset" to clear data
 
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
 ### `npm run build`
 
